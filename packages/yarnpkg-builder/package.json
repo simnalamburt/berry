@@ -16,7 +16,7 @@
     "esbuild-wasm": "^0.8.36",
     "filesize": "^4.1.2",
     "fork-ts-checker-webpack-plugin": "^5.0.0",
-    "semver": "^7.1.2",
+    "semver": "^7.5.2",
     "terser-webpack-plugin": "^3.0.4",
     "ts-loader": "^7.0.5",
     "tslib": "^1.13.0",

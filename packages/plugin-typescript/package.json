@@ -6,7 +6,7 @@
   "dependencies": {
     "@yarnpkg/plugin-pack": "workspace:^2.2.3",
     "algoliasearch": "^4.2.0",
-    "semver": "^7.1.2",
+    "semver": "^7.5.2",
     "tslib": "^1.13.0"
   },
   "peerDependencies": {
